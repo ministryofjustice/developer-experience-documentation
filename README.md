@@ -1,5 +1,7 @@
 # Developer Experience Documentation
 
+[![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/developer-experience-documentation/badge)](https://github-community.service.justice.gov.uk/repository-standards/technical-standard/repositories/developer-experience-documentation)
+
 This repository contains the Ministry of Justice Developer Experience documentation site, built with the Government Digital Service [tech-docs-gem](https://github.com/alphagov/tech-docs-gem).
 
 It is the home for guidance on:
